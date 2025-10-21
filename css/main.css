@@ -1,0 +1,647 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@100..800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Sora", serif;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+ul {
+    list-style: none;
+}
+
+nav {
+    position: fixed;
+    top: 0px;
+    width: 100%;
+    background-color: white;
+    z-index: 999;
+}
+
+nav .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 30px 0px;
+}
+
+nav .logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    animation: logo 3s linear infinite;
+}
+
+@keyframes logo {
+    0% {
+        transform: rotateY(0deg);
+    }
+
+    50% {
+        transform: rotateY(180deg);
+    }
+
+    100% {
+        transform: rotateY(360deg);
+    }
+}
+
+.logo h1 {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.links {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.links li {
+    padding-bottom: 4px;
+    position: relative;
+    cursor: pointer;
+}
+
+.links li::after {
+    content: "";
+    position: absolute;
+    bottom: 0px;
+    left: 0px;
+    width: 0px;
+    height: 4px;
+    background-color: black;
+    transition: all .3s ease-in-out;
+}
+
+.links li:hover::after {
+    width: 100%;
+}
+
+.links a {
+    font-size: 20px;
+    color: #27272A;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.icons button {
+    padding: 8px 18px;
+    background-color: black;
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    border-radius: 6px;
+    transition: all .3s ease-in-out;
+    cursor: pointer;
+    box-shadow: 0px 0px 10px 4px gray;
+}
+
+.icons button:hover {
+    background-color: white;
+    border-color: black;
+    color: black;
+    transform: scale(1.1);
+}
+
+.icons button:active {
+    background-color: black;
+    color: white;
+}
+
+
+
+
+
+
+.hero {
+    margin-top: 110px;
+}
+
+.hero .container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.hero_info {
+    width: 545px;
+}
+
+.hero_info h1 {
+    font-size: 40px;
+    font-weight: 400;
+    color: #000000;
+    margin-bottom: 20px;
+    margin-top: 140px;
+}
+
+.hero_info h1 span {
+    color: blue;
+    font-weight: 700;
+}
+
+.hero_info p {
+    font-weight: 400;
+    font-size: 15px;
+    margin-bottom: 110px;
+    line-height: 20px;
+    color: #71717A;
+}
+
+.boxs {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.box {
+    width: 60px;
+    height: 60px;
+    border: 2px solid black;
+    display: flex;
+    justify-content: center;
+    padding-top: 15px;
+    border-radius: 6px;
+    transition: all .3s ease-in-out;
+    cursor: pointer;
+}
+
+.box:hover {
+    background-color: black;
+    color: white;
+}
+
+.box h4 {
+    font-size: 25px;
+}
+
+
+
+
+
+.hero_rasm {
+    width: 650px;
+    position: relative;
+    padding: 260px 0px;
+}
+
+
+
+.hero_rasm img {
+    left: -180px;
+    top: 0px;
+    position: absolute;
+    width: 810px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.skill .container {
+    margin-top: 80px;
+    margin-bottom: 90px;
+}
+
+.skill h1 {
+    font-size: 48px;
+    font-weight: 400;
+    color: #000000;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.cards .card {
+    width: 200px;
+    height: 200px;
+    border: 2px solid black;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    padding-top: 15px;
+    border-radius: 6px;
+    transition: all .3s ease-in-out;
+    cursor: pointer;
+}
+
+.card:hover {
+    background-color: black;
+    color: white;
+}
+
+.card h4 {
+    font-size: 40px;
+    margin-bottom: 16px;
+}
+
+
+
+
+
+
+.expres {
+    background-color: black;
+}
+
+.expres .container {
+    padding-bottom: 40px;
+}
+
+.expres h1 {
+    font-size: 48px;
+    font-weight: 400;
+    color: white;
+    text-align: center;
+    padding: 50px 0px;
+}
+
+
+.saytlar {
+    display: flex;
+    flex-direction: column;
+}
+
+.sayt {
+    width: 1100px;
+    margin: 0 auto;
+    color: white;
+    border: 1px solid white;
+    border-radius: 9px;
+    margin-bottom: 20px;
+    padding: 20px 23px;
+}
+
+.sayt:hover {
+    background-color: #27272A;
+    border-color: #27272A;
+}
+
+.sayt p {
+    font-style: 16px;
+    font-weight: 400;
+    color: #D4D4D8;
+}
+
+.geogle {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    ;
+}
+
+.lead {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.lead i {
+    font-size: 30px;
+}
+
+.lead h3 {
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.geogle p {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+
+
+
+
+
+
+.man .container {
+    padding: 60px 0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.man .man_imglar {
+    width: 530px;
+}
+
+.man_imglar img {
+    width: 100%;
+}
+
+.he_abouts {
+    width: 600px;
+}
+
+.he_abouts h1 {
+    font-size: 48px;
+    font-weight: 400;
+    margin-bottom: 30px;
+}
+
+.he_abouts p {
+    font-size: 18px;
+    font-weight: 400;
+    color: #71717A;
+    margin-bottom: 25px;
+}
+
+
+
+
+
+
+
+
+.projects {
+    background-color: #000000;
+    color: white;
+}
+
+.projects h1 {
+    font-size: 48px;
+    font-weight: 400;
+    color: white;
+    text-align: center;
+    padding: 70px 0px;
+}
+
+.cryptos {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.crypto {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 40px;
+}
+
+.applications {
+    width: 550px;
+}
+
+.applications img {
+    width: 100%;
+}
+
+.application {
+    text-align: left;
+    width: 600px;
+}
+
+.application h2 {
+    font-size: 48px;
+    font-weight: 800;
+    margin-bottom: 30px;
+}
+
+.application h3 {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+
+.application p {
+    font-size: 16px;
+    font-weight: 400px;
+    color: #71717A;
+    margin-bottom: 20px;
+}
+
+.application .square {
+    color: white;
+    font-size: 18px;
+}
+
+
+
+
+
+
+
+
+
+
+.testominal h1 {
+    font-size: 48px;
+    padding: 60px 0px;
+    font-weight: 500;
+    color: #000000;
+    text-align: center;
+}
+
+.users {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+.user {
+    padding: 30px 40px;
+    width: 350px;
+    text-align: center;
+    box-shadow: 0px 0px 10px 2px gray;
+    border-radius: 10px;
+    transition: all .3s ease-in-out;
+    background-color: white;
+}
+
+.user:hover {
+    background-color: black;
+    color: #fff;
+}
+
+.user img {
+    width: 100px;
+    margin-bottom: 20px;
+}
+
+.user p {
+    font-size: 16px;
+    font-weight: 400;
+    /* color: #1F2326; */
+}
+
+.line {
+    width: 120px;
+    height: 2px;
+    background-color: black;
+    margin: 0 auto;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+
+.user h4 {
+    font-size: 20px;
+    font-weight: 600;
+    /* color: #1F2326; */
+    margin-bottom: 20px;
+}
+
+.user h3 {
+    font-size: 16px;
+    font-weight: 600;
+    /* color: #707070; */
+}
+
+
+
+
+
+
+.spcial {
+    margin-top: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+.special_bios {
+    width: 500px;
+}
+
+.special_bios input {
+    padding: 17px 14px;
+    width: 100%;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    border: 2px solid black;
+    outline: none;
+}
+
+.special_bios textarea {
+    padding: 9px 10px;
+    width: 100%;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    border: 2px solid black;
+    outline: none;
+}
+
+.touch {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.touch button {
+    padding: 15px 16px;
+    background-color: black;
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+    border-radius: 5px;
+    border: 2px solid black;
+    transition: all .3s ease;
+}
+
+.touch button:hover {
+    background-color: white;
+    border: 2px solid black;
+    color: black;
+}
+
+.boxs1 {
+    gap: 19px;
+}
+
+.special_email {
+    width: 600px;
+}
+
+.special_email .lets {
+    font-size: 48px;
+    font-weight: 800;
+    color: black;
+    padding-right: 50px;
+    margin-bottom: 20px;
+}
+
+.lets b {
+    color: blue;
+    font-size: 50px;
+}
+
+.special_email p {
+    font-size: 16px;
+    font-weight: 400;
+    color: #71717A;
+    margin-bottom: 50px;
+}
+
+.special_email h4 {
+    font-size: 28px;
+    font-weight: 500;
+    color: black;
+    margin-bottom: 10px;
+}
+
+
+
+
+
+
+
+footer {
+    background-color: #000000;
+}
+
+footer .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: white;
+    margin-top: 70px;
+    padding: 20px 0px;
+}
+
+.pastki_logo {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 20px;
+    font-weight: 700;
+    color: white;
+    animation: logo 2s linear infinite;
+}
+
+.figma{
+    text-align: right;
+    line-height: 30px;
+    font-size: 16px;
+    font-weight: 600;
+    color: white;
+}
